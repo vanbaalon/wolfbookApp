@@ -38,5 +38,5 @@ Build output (`build/`, `dist/`) and download caches are never committed.
 
 ## Licence
 
-To be decided for the packaging code. The bundled components keep their own licences: Code-OSS
-and VSCodium (MIT), Wolfbook (see its repository).
+The packaging code in this repository is MIT-licensed (see `LICENSE`). The bundled components
+keep their own licences: Code-OSS and VSCodium (MIT), Wolfbook (see its repository).
