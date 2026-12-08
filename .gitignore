@@ -1,0 +1,33 @@
+# Build output and caches — never committed
+build/
+dist/
+.cache/
+*.dmg
+*.AppImage
+*.deb
+*.exe
+*.vsix
+*.zip
+*.tar.gz
+
+# The extension is consumed as an artifact, never copied into this repo
+/extension/
+/out/
+
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+
+# Signing material
+*.p12
+*.pem
+*.cer
+*.provisionprofile
+
+# Agent guidance and internal notes: local only, never pushed
+CLAUDE.md
+AGENTS.md
+.claude/
+.vscode/
